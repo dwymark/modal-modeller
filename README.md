@@ -4,6 +4,8 @@ A toolkit for constructing, visualizing, and analyzing Kripke models (possible w
 
 Created in early 2022 by Daniel Wymark in collaboration with Colin Bloomfield, as an investigation into the combinatorial properties of possible worlds models.
 
+This README was written by Claude Code, instructed by Daniel Wymark.
+
 ## Background
 
 A Kripke model M = (W, R, V) consists of:
